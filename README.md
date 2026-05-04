@@ -118,6 +118,27 @@ The high repeat rate indicates strong product-market fit and customer satisfacti
 | ROAS 1.97 | Conversion funnel leakage | A/B test checkout flow; retarget abandoned carts within 2-hour window |
 
 ---
+## 📊 Dashboards
+
+### Overview
+![Overview Dashboard](dashboard_overview.png)
+
+### Orders Analysis
+![Orders Dashboard](dashboard_orders.png)
+
+### Customer Analysis
+![Customer Dashboard](dashboard_customers.png)
+
+### Rating & Delivery
+![Rating Dashboard](dashboard_ratings_delivery.png)
+
+### Inventory & Product Performance
+![Inventory Dashboard](dashboard_inventory.png)
+
+### Marketing Analysis
+![Marketing Dashboard](dashboard_marketing.png)
+
+---
 
 ## Project Structure
 
