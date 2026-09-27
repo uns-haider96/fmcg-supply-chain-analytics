@@ -144,22 +144,16 @@ The high repeat rate indicates strong product-market fit and customer satisfacti
 
 ```
 fmcg-supply-chain-analytics/
-├── sql/
-│   ├── 01_data_loading.sql
-│   ├── 02_cleaning_and_transforms.sql
-│   ├── 03_delivery_analysis.sql
-│   ├── 04_inventory_damage.sql
-│   └── 05_marketing_kpis.sql
-├── powerbi/
-│   └── blinkit_dashboard.pbix        # Power BI dashboard file
-├── reports/
-│   └── strategic_recommendations.md  # Full recommendations memo
-├── screenshots/
-│   ├── dashboard_overview.png
-│   ├── delivery_kpis.png
-│   └── inventory_heatmap.png
+├── dashboard_overview.png
+├── dashboard_orders.png
+├── dashboard_customers.png
+├── dashboard_ratings_delivery.png
+├── dashboard_inventory.png
+├── dashboard_marketing.png
 └── README.md
 ```
+
+The SQL scripts, Power BI (.pbix) file and full recommendations memo are not included in this repository; representative queries are shown in the Methodology section above.
 
 ---
 
